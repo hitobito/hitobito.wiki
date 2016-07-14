@@ -13,4 +13,4 @@
 
 # Community Meetings
 
-* [Community Meetings](communitymeetings)
+* [Community Meetings](Community-Meetings)
