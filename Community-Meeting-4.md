@@ -28,6 +28,8 @@ Grundsätzlich haben wir bei der Kommunikation noch viel zu verbessern, vor alle
 * Wenn eine Organisation ein Thema angehen will, dann kommuniziert Puzzle das aktiv an alle Partner, damit sich einbringen kann, wer sich schon Gedanken zum Thema gemacht hat.
 * Um bestimmte Features Themen anzugehen organisiert Puzzle/hitobito neu Workshop/Onlinemeetings, bei denen alle interessierten Parteien teilnehmen könnnen.
 
+Grob dokumentiert unter [Collaborative Development](https://github.com/hitobito/hitobito/wiki/Collaborative-Development)
+
 ## Feature Rechnungsmodul
 
 https://github.com/hitobito/hitobito/milestone/2
