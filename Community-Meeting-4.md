@@ -1,5 +1,7 @@
 The meeting was held in German, so we keep the meeting minutes in German as well.
 
+Community Meeting 4 - 13. July 2016 - Bern, Switzerland
+
 ## Rückblick 2015/2016
 
 * Pro Natura Jugend & DSJ als neue Kunden
