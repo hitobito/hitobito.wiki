@@ -39,6 +39,7 @@ Das Modul Rechnungsstellung wird kurz vorgestellt. Es wird vor allem klar, dass 
 ## Feature Duplikats/Dublettenkontrolle
 
 https://github.com/hitobito/hitobito/milestone/3
+
 Prototyp: https://invis.io/3Z7RTPKSW#/169360065_Admin_Start
 
 * Cevi löst bisher Duplikate so, dass sie bei der duplizierten Person die Daten rausnehmen und als Vulgo (Ceviname) "Duplikat" eintragen.
@@ -48,7 +49,3 @@ Prototyp: https://invis.io/3Z7RTPKSW#/169360065_Admin_Start
 
 * Phundus und eCamp fänden es durchaus interessant, wenn man sich via hitobito authentifizieren könnte.
 * Gäbe es auch eine Möglichkeit, dass nicht jede hitobito Instanz separat hinterlegt werden muss, so dass eine Zwischenstelle schaut, wo diese Personen einen Account hat?
-
-## Learning aus diesem Community Treffen
-
-* Inhaltliche spezifischer Austausch zu Erweiterungen haben nicht so gut Platz, Ziel in Zukunft eher auf die Priorisierung setzen, sehen was sind bei den verschiedenen Organisationen die grossen Themen.
