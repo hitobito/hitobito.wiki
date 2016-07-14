@@ -47,5 +47,7 @@ Prototyp: https://invis.io/3Z7RTPKSW#/169360065_Admin_Start
 
 ## hitobito Authentifizierung
 
+https://github.com/hitobito/hitobito/issues/71
+
 * Phundus und eCamp fänden es durchaus interessant, wenn man sich via hitobito authentifizieren könnte.
 * Gäbe es auch eine Möglichkeit, dass nicht jede hitobito Instanz separat hinterlegt werden muss, so dass eine Zwischenstelle schaut, wo diese Personen einen Account hat?
