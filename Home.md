@@ -1,6 +1,6 @@
-**General Information can be found on http://hitobito.com/**
+# General Information can be found on http://hitobito.com/
 
-## Vorgehen für kollaborative Erweiterungen von hitobito
+# Vorgehen für kollaborative Erweiterungen von hitobito
 
 - Jede Person darf auf Github Erweiterungs- und Änderungswünsche einbringen.
 - Gibt eine Partnerorganisation an, dass sie eine Erweiterung angehen will, wird das issue um das [Tag "under consideration"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22under+consideration%22) erweitert. Zu diesem Zeitpunkt können alle Partnerorganisationen informiert werden.
@@ -10,5 +10,7 @@
 - hitobito-org macht eine Schätzung.
 - Finanzierung wird gemeinsam geklärt, inkl. Entscheidungsträger ([Tag "ready"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready%22))
 - Planung der Entwicklung ([Tag "planned"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22planned%22)).
+
+# Community Meetings
 
 * [Community Meetings](communitymeetings)
