@@ -19,7 +19,7 @@ Community Meeting 4 - 13. July 2016 - Bern, Switzerland
 
 ## Kommunikation
 
-Grundsätzlich haben wir bei der Kommunikation noch viel zu verbessern, vor allem wollen wir einen stärkeren Austausch fördern, die Kommunikation soll nicht nur zwischen Puzzle ITC und den jeweilen Organisation erfolgen.
+Grundsätzlich haben wir bei der Kommunikation noch viel zu verbessern, vor allem wollen wir einen stärkeren Austausch fördern. Die Kommunikation soll nicht nur zwischen Puzzle ITC und der jeweiligen Organisation erfolgen, sondern innerhalb der ganzen Community gestreut werden.
 
 * Bugs/Support gibt es jetzt einen klaren Verantwortlichen, Anfragen können direkt in https://github.com/hitobito/hitobito/issues erfasst werden oder an support@hitobito.com geschickt werden.
 * Neue Features im Core werden neu aktiv kommuniziert, sobald sie fertiggestellt sind und auf der Integrationsumgebung ausprobiert werden können.
@@ -27,6 +27,8 @@ Grundsätzlich haben wir bei der Kommunikation noch viel zu verbessern, vor alle
 * Wir führen zukünftige Projekte direkt auf Github, das löst das aktuelle Redmine ab.
 * Wenn eine Organisation ein Thema angehen will, dann kommuniziert Puzzle das aktiv an alle Partner, damit sich einbringen kann, wer sich schon Gedanken zum Thema gemacht hat.
 * Um bestimmte Features Themen anzugehen organisiert Puzzle/hitobito neu Workshop/Onlinemeetings, bei denen alle interessierten Parteien teilnehmen könnnen.
+* In einem Newsletter informieren wir aktiv, sobald es etwas zu kommunizieren gibt. 
+* In regelmässigen Telefonkonferenzen tauschen sich die Exponenten der Kunden-Community mit den Leuten von hitobito aus. Vorgesehen sind 4 Telcos pro Jahr.
 
 Grob dokumentiert unter [Collaborative Development](https://github.com/hitobito/hitobito/wiki/Collaborative-Development)
 
