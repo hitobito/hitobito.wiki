@@ -2,50 +2,40 @@
 (Features beschreiben hitobito auf einer sachlichen, funktionalen Ebene.)
 
 ## Zentrale Mitgliederverwaltung mit Zugang für alle Mitglieder
-Eine Lösung die von allen Verbandsmitgliedern gebraucht werden kann. Mitglieder erhalten aufgrund ihrer Rolle in der Organisation entsprechende Zugriffsrechte.
-Zentrale Datenhaltung
- 
+Eine Lösung mit Zugang für alle Verbandsmitglieder. Mitglieder erhalten aufgrund ihrer Rolle in der Organisation entsprechende Zugriffsrechte für hitobito. Dank zentraler Datenhaltung gibt es keine Redundanzen und keine Medienbrüche. 
 
 ## Komplexe Strukturen abbilden
-Komplexe Organisationsstrukturen mit deren Rollen abbilden, hitobito wird auf die individuellen Bedürfnisse hin angepasst.
-Flexibles durchgängiges Rollenssystem.
-
-
+Mit hitobito lassen sich komplexe Organisationsstrukturen mit deren Rollen abbilden. Die Grundversion liefert dazu ein generisches Modell. Gehen Ihre Bedürfnisse weiter als das, kann hitobito individuell angepasst und erweitert werden. 
 
 ## Kursverwaltung 
-Kurse und Qualifikationen
-Kursarten und Qualifikationen selber administrieren
+In hitobito können Kurse und damit verbundene Qualifikationen verwaltet werden. Sie können dabei Kursarten und Qualifikationen selber erstellen und administrieren. Ihre Mitglieder können sich über hitobito für die Kurse anmelden.
 
 ## Events und online-Anmeldungen
-Auf verschiedenen Organisationsstufen
-Lager, Rollen, Anmeldeprozedere, 
+Egal ob nationaler Anlass oder regionales Treffen - mit hitobito können auf verschiedenen Organisationsstufen Events und Lager verwaltet werden. Mitsamt den dafür nötigen Rollen und dem kompletten Anmeldeprozedere. 
 
-## Mailinglisten- und Abo-System
-Ist dies für potenzielle Kunden verständlich?
-Dynamische Mailingliste, die Personen werden aufgrund ihrer Rolle oder Eventteilnahme in die Abos eingeschlossen.
+## Mailinglisten- und Abo-System für Versände
+Die Kommunikation mit ihren Mitgliedern erfolgt über eigens definierte Mailinglisten. Je nach Wunsch kann die Kommunikation dort einseitig oder unter allen beteiligten Mitgliedern einer Liste erfolgen. Bei den dynamischen Listen können Personen aufgrund ihrer Rolle oder Eventteilnahme automatisch eingeschlossen werden.
+
+Mitglieder können sich für Mailinglisten oder auch physische Versände selber abonnieren. Für den Postversand stehen verschiedene Etikettenformate zur Verfügung.
 
 
 # Adressierte “Pains“ und Kundennutzen
+(Im Gegensatz zu den Features wird hier die Kundensicht besser dargestellt. -> Feedback aus Customer Research)
 
 ## Eine Lösung für die gesamte Organisation
 Besteht Ihre Organisation aus verschiedenen kantonalen, regionalen oder kommunalen Sektionen? Möchten Sie sämtliche Mitglieder in einer Software-Lösung vereinen, dabei aber auch Aspekte des Datenschutzes sowie  Bedürfnisse von Kantonen und Sektionen berücksichtigen?
 
 hitobito bietet ein flexibles und auf individuelle Bedürnfisse anpassbares Organisations-, Rollen- und Berechtigungssystem. Einen Überblick Eine ausführliche Dokumentation findet sich auf [https://github.com/hitobito/hitobito/blob/master/doc/architecture/08_konzepte.md].  
 
-## Aktuelle Mitgliederdaten
-Mitglieder halten ihre Daten aktuell. 
-Komplexe Organisationsstrukturen mit deren Rollen abbilden, hitobito wird auf die individuellen Bedürfnisse hin angepasst.
-Flexibles durchgängiges Rollenssystem.
+## Aktuelle und zentrale Mitgliederdaten
+Ihre Mitglieder haben Zugriff auf hitobito und halten ihre Daten so aktuell. Sektionen und Regionen können für ihre Bedürfnisse das gleiche System benutzen und Daten brauchen nicht über verschiedene Datenbanken und Tabellen hin- und hergeschoben werden. Bedürnfisse des Datenschutzes (z.B. dass der Dachverband keinen Zugriff auf persönliche Daten ausserhalb seiner Befugnisse hat) können mit hitobito adressiert werden. 
 
 ## Gemeinsame Entwicklung und individuelle Freiheiten
-Gemeinsamer Teil: Kosteneinsparungen, laufende Verbesserungen
-Individueller Teil: volle Flexibilität
-Weitere Informationen siehe [Gemeinschaftslösung]
+hitobito wurde von Beginn weg als Gemeinschaftslösung aufgebaut. So ist der Quellcode in einen generellen- und einen spezifischen Teil unterteilt. Dank den Gemeinsamkeiten erzielen Sie Kosteneinsparungen bei der Wartung und dem Support der Lösung. Sie kommen so auch in den Genuss von laufende Verbesserungen. 
+Der individuelle Teil garantiert volle Flexibilität bei der Umsetzung ihrer Anforderungen. Weitere Informationen siehe [Gemeinschaftslösung].
 
-##Mailinglisten- und Abo-System
-Ist dies für potenzielle Kunden verständlich?
-Dynamische Mailingliste, die Personen werden aufgrund ihrer Rolle oder Eventteilnahme in die Abos eingeschlossen.
-
+## Mailinglisten- und Abo-System
+Mailinglisten sind ein standardisierter Ansatz für die Kommunikation an und innerhalb bestimmter Gruppen. Die zu adressierenden Personen werden dabei dynamisch aufgrund ihrer Rolle oder Teilnahme an einem Anlass zusammengestellt. So brauchen Sie keine separaten Listen mit Empfängern zu führen. Nach dem gleichen Prinzip lassen sich auch Etiketten für Postversände drucken.
 
 
 # Gemeinschaftslösung
