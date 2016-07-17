@@ -1,30 +1,41 @@
 # Features der Lösung
 (Features beschreiben hitobito auf einer sachlichen, funktionalen Ebene.)
+
+## Zentrale Mitgliederverwaltung mit Zugang für alle Mitglieder
+Eine Lösung die von allen Verbandsmitgliedern gebraucht werden kann. Mitglieder erhalten aufgrund ihrer Rolle in der Organisation entsprechende Zugriffsrechte.
+Zentrale Datenhaltung
+ 
+
 ## Komplexe Strukturen abbilden
 Komplexe Organisationsstrukturen mit deren Rollen abbilden, hitobito wird auf die individuellen Bedürfnisse hin angepasst.
 Flexibles durchgängiges Rollenssystem.
-## Eine Lösung die von allen Verbandsmitgliedern gebraucht werden kann.
-Zentrale Datenhaltung
-Durch die Rollen vergeben wir auch die Berechtigungen 
+
+
+
 ## Kursverwaltung 
 Kurse und Qualifikationen
 Kursarten und Qualifikationen selber administrieren
+
 ## Events und online-Anmeldungen
 Auf verschiedenen Organisationsstufen
 Lager, Rollen, Anmeldeprozedere, 
+
 ## Mailinglisten- und Abo-System
 Ist dies für potenzielle Kunden verständlich?
 Dynamische Mailingliste, die Personen werden aufgrund ihrer Rolle oder Eventteilnahme in die Abos eingeschlossen.
 
+
 # Adressierte “Pains“ und Kundennutzen
 
+## Eine Lösung für die gesamte Organisation
+Besteht Ihre Organisation aus verschiedenen kantonalen, regionalen oder kommunalen Sektionen? Möchten Sie sämtliche Mitglieder in einer Software-Lösung vereinen, dabei aber auch Aspekte des Datenschutzes sowie  Bedürfnisse von Kantonen und Sektionen berücksichtigen?
+
+hitobito bietet ein flexibles und auf individuelle Bedürnfisse anpassbares Organisations-, Rollen- und Berechtigungssystem. Einen Überblick Eine ausführliche Dokumentation findet sich auf [https://github.com/hitobito/hitobito/blob/master/doc/architecture/08_konzepte.md].  
+
 ## Aktuelle Mitgliederdaten
+Mitglieder halten ihre Daten aktuell. 
 Komplexe Organisationsstrukturen mit deren Rollen abbilden, hitobito wird auf die individuellen Bedürfnisse hin angepasst.
 Flexibles durchgängiges Rollenssystem.
-
-## Eine Lösung für die gesamte Organisation
-Zentrale Datenhaltung, Verwendung des Systems von einzelnen Mitgliedern, Bedürfnisse von Kantonen und Sektionen abbilden.
-Durch die Rollen vergeben wir auch die Berechtigungen → Privatsphäre und Datenschutz, wo nötig - wichtige Informationen, wo sinnvoll. 
 
 ## Gemeinsame Entwicklung und individuelle Freiheiten
 Gemeinsamer Teil: Kosteneinsparungen, laufende Verbesserungen
@@ -92,7 +103,8 @@ Betrieb
 # SLA: Support- und Antwortzeiten
 	
 # WHY? oder Vision
-
+rst: hitobito als Standardlösung für Vereine
+ak: "Meta-hitobito": Kombination unterschiedlicher Themen wie TEAL Organizations, "enablement", digitale Entscheidfindung etc. und hitobito ist der Weg dorthin.
 
 
 
