@@ -7,3 +7,7 @@
 # Community Meetings
 
 * [Community Meetings](Community-Meetings)
+
+# Communication
+
+* [Texte und Textbausteine](Texts)
