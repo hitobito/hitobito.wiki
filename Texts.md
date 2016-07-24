@@ -37,7 +37,6 @@ Der individuelle Teil garantiert volle Flexibilität bei der Umsetzung ihrer Anf
 ## Mailinglisten- und Abo-System
 Mailinglisten sind ein standardisierter Ansatz für die Kommunikation an und innerhalb bestimmter Gruppen. Die zu adressierenden Personen werden dabei dynamisch aufgrund ihrer Rolle oder Teilnahme an einem Anlass zusammengestellt. So brauchen Sie keine separaten Listen mit Empfängern zu führen. Nach dem gleichen Prinzip lassen sich auch Etiketten für Postversände drucken.
 
-
 # Gemeinschaftslösung
 ## Freie Software als Basis
 hitobito ist eine Gemeinschaftslösung auf der Basis freier und quelloffener Software. Kunden und Benutzer bestimmen die Funktionalität der Software. In der Community kannst du dich einbringen und mit anderen diskutieren, welche neuen Features implementiert werden sollen. Die Finanzierung kann mit diesem Modell auf verschiedene Schultern verteilt werden.
@@ -67,23 +66,22 @@ hitobito vereint seine Kunden, Nutzer und Entwickler in einer Community. Dafür 
 ## Aussagen von Testimonials 
 
 # Leistungen
-## Agiles Vorgehen – Konzeptionsworkshops, Design, Implementierung, repeat.
-Anpassen von hitobito auf deine individuellen Bedürfnisse
-Erweiterungen der Lösung (mit Partnern) nach deinen Wünschen
-Betrieb der Lösung inkl. Backup, Support und Wartung (mit Partnern)
-Pflege der Kunden-Community und der Gemeinschaftslösung 
+## Anpassen von hitobito auf deine individuellen Bedürfnisse
 
-## Grundpaket
 Struktur, Rollen, Berechtigungen, einfache Attribute. Workshops für RE und Konzeption, Umsetzung
 Die Funktionalität entspricht der Demoversion http://demo.hitobito.com
+Migrationen von bestehenden Daten.
 
-## Erweiterungen auf Wunsch: Benutzer bestimmt, was die Software macht, nicht umgekehrt!
+Agiles Vorgehen – Konzeptionsworkshops, Design, Implementierung, repeat.
+
+## Erweiterungen der Lösung (mit Partnern) nach deinen Wünschen
 Benutzer steht im Zentrum, wir haben die Methoden und Werkzeuge, um die Anforderungen zu sammeln und fliessend in hitobito zu integrieren. Zusammen mit unseren Partnern entwickeln wir die Lösung für euch weiter und stellen dabei sicher, dass möglichst alle davon profitieren können. 
 
-## Migrationen von bestehenden Daten
-Sind NICHT enthalten und werden separat verrechnet.
+## Betrieb der Lösung inkl. Backup, Support und Wartung (mit Partnern)
+## Pflege der Kunden-Community und der Gemeinschaftslösung 
 
-## Preise
+
+# Preise
 Grundpaket
 Stundenansätze
 Betrieb
