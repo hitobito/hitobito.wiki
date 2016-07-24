@@ -40,10 +40,12 @@ Mailinglisten sind ein standardisierter Ansatz für die Kommunikation an und inn
 
 # Gemeinschaftslösung
 ## Freie Software als Basis
-hitobito ist eine Gemeinschaftslösung auf der Basis freier quelloffener Software. Du bestimmst als Kunde und Benutzer, was die Software machen soll - und nicht umgekehrt. In der Community kannst du dich einbringen und mit anderen diskutieren, welche neuen Features implementiert werden sollen. Die Finanzierung kann mit diesem Modell auf verschiedene Schultern verteilt werden.
+hitobito ist eine Gemeinschaftslösung auf der Basis freier und quelloffener Software. Kunden und Benutzer bestimmen die Funktionalität der Software. In der Community kannst du dich einbringen und mit anderen diskutieren, welche neuen Features implementiert werden sollen. Die Finanzierung kann mit diesem Modell auf verschiedene Schultern verteilt werden.
+
+Wir von hitobito kümmern uns um die Prozesse für die Software-Entwicklung und den Betrieb, die Qualität der Software sowie um Wartung und Support. Je nach Bedürfnissen und Möglichkeiten der Kunden stehen dazu verschiedene [Angebote] bereit.
 
 ## Plugin-Architektur
-Die Architektur von hitobito ermöglicht es, dass alle Beteiligten von allgemeinen Verbesserungen profitieren und individuelle Wünsche dennoch umgesetzt werden können.   
+Die Architektur von hitobito ermöglicht es, dass alle Beteiligten von allgemeinen Verbesserungen profitieren und individuelle Wünsche dennoch umgesetzt werden können. Dies erreichen wir, indem der Quellcode aufgeteilt ist in einen Kern und in Plugins. 
 
 # Über uns 
 ## Wer wir sind
@@ -52,14 +54,13 @@ Die Architektur von hitobito ermöglicht es, dass alle Beteiligten von allgemein
 * Thomas
 
 # Philosophie
-
-hitobito bedeutet auf japanisch “Menschen“ oder “Jedermann“. hitobito basiert auf freier Software und dem Prinzip von Geben und Nehmen. Gemeinsam mit Kunden, Partnern und Benutzern wollen wir hitobito weiterentwickeln. Dabei setzen wir auf Selbstbestimmung, Offenheit und Fairness. Unsere Arbeit macht Sinn und Spass – wir wollen neue Formen der Zusammenarbeit und neue Geschäftsmodelle ausprobieren. hitobito soll dabei mit uns, unseren Partnern und unseren Kunden wachsen.
+hitobito bedeutet auf japanisch “Menschen“ oder “Jedermann“. [XXX Bezug zum Namen machen XXX]. hitobito basiert auf freier Software und dem Prinzip von Geben und Nehmen. Gemeinsam mit Kunden, Partnern und Benutzern wollen wir hitobito weiterentwickeln. Dabei setzen wir auf Selbstbestimmung, Offenheit und Fairness. Wir wollen neue Formen der Zusammenarbeit und neue Geschäftsmodelle ausprobieren. hitobito soll dabei mit uns, unseren Partnern und unseren Kunden wachsen.
 
 # Partner
-
-hitobito vereint seine Kunden, Nutzer und Entwickler in einer Community. Dafür bauen wir unser Netzwerk laufend aus. Professionelle Software-Firmen sichern die Qualität des Codes und sorgen für eine stabile und sichere Infrastruktur inklusive Datenhaltung.
+hitobito vereint seine Kunden, Nutzer und Entwickler in einer Community. Dafür bauen wir unser Netzwerk laufend aus. Professionelle Software-Firmen sichern als [XXXzertifizierteXXX] Partner von hitobito die Qualität des Codes und sorgen für eine stabile und sichere Infrastruktur inklusive Datenhaltung.
 * Puzzle ITC GmbH – the open source company
 * APPUiO – Swiss Enterprise PaaS
+* Zeilenwerk GmbH
 
 # Referenzen
 ## Logospiegel mit Angaben zu Mitgliedern und Gruppen 
