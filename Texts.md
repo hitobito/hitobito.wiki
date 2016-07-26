@@ -66,26 +66,30 @@ hitobito vereint seine Kunden, Nutzer und Entwickler in einer Community. Dafür 
 ## Aussagen von Testimonials 
 
 # Leistungen
-## Anpassen von hitobito auf deine individuellen Bedürfnisse
+## Anpassen an hitobito auf individuelle Bedürfnisse
+In einem eigenen Plugin werden Organisationsstruktur, Rollen und Berechtigungen sowie einfache Attribute auf individuelle Bedürfnisse angepasst. In Workshops mit Usability Spezialisten ermitteln wir die Bedürfnisse und konzipieren die individuelle Lösung. Die Realisierung erfolgt danach agil mit unseren Partnern. Die Funktionalität der Lösung entspricht der Demoversion [http://demo.hitobito.com]. Erweiterungen der Lösung sind ebenfalls individuell möglich, erfolgen aber im Idealfall mit der Community.
 
-Struktur, Rollen, Berechtigungen, einfache Attribute. Workshops für RE und Konzeption, Umsetzung
-Die Funktionalität entspricht der Demoversion http://demo.hitobito.com
-Migrationen von bestehenden Daten.
+## Erweiterungen der Lösung auf Wünsche der Community
+Unsere Kunden und Benutzer stehen im Zentrum. Wir haben die Methoden und Werkzeuge, um die Anforderungen zu sammeln und fliessend in hitobito zu integrieren. Zusammen mit unseren Partnern entwickeln wir die Lösung weiter und stellen dabei sicher, dass möglichst viele davon profitieren können. 
 
-Agiles Vorgehen – Konzeptionsworkshops, Design, Implementierung, repeat.
+## Betrieb der Lösung inkl. Backup, Support und Wartung
+Auf Wunsch betreiben wir die Lösung und stellen zusammen mit unseren Partnern Wartung und Support sicher.  
 
-## Erweiterungen der Lösung (mit Partnern) nach deinen Wünschen
-Benutzer steht im Zentrum, wir haben die Methoden und Werkzeuge, um die Anforderungen zu sammeln und fliessend in hitobito zu integrieren. Zusammen mit unseren Partnern entwickeln wir die Lösung für euch weiter und stellen dabei sicher, dass möglichst alle davon profitieren können. 
-
-## Betrieb der Lösung inkl. Backup, Support und Wartung (mit Partnern)
-## Pflege der Kunden-Community und der Gemeinschaftslösung 
-
+## Pflege der Kunden-Community, der Gemeinschaftslösung und der Partner
+Nach dem Vorbild von Open Source Foundations kümmern wir uns darum, dass die Bedürfnisse der Kundencommunity im Sinne der Gesamtlösung weiterentwickelt wird. Wir pflegen ein Partnernetzwerk, um neue Features und Verbesserungen effektiv und möglichst günstig umzusetzen. Die Finanzierung erfolgt nach dem Prinzip des Crowdfunding. 
 
 # Preise
-Grundpaket
-Stundenansätze
-Betrieb
-“Subscriptions“
+*Grundpaket Individuallösung*
+Für die [Anpassen an hitobito auf individuelle Bedürfnisse] fallen Kosten von CHF 8'000.- bis 15'000.- an. Der Preis ist abhängig von der Komplexität der Organisation sowie eigenen Vorarbeiten.
+
+*Betrieb Individuallösung*
+Wir betreiben Individuallösungen auf Wunsch auf einer modernen Plattform mit professionellen Partnern.
+
+*Wartung und Support im Abonnement*
+Wir halten die Software auf dem neusten Stand. Das bedeutet Sicherheitsupdates sowie Weiterentwicklungen aus der community. Zudem stehen wir auf Wunsch als Ansprechpartner für Wünsche oder Probleme zur Verfügung. 
+
+*hitobito as a Service*
+
 
 # AGB
 	
