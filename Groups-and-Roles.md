@@ -40,3 +40,7 @@ But it is better understood with an example:
       - **Jugendgruppe**
 
 This way you can see how the groups can be structured and we have one complete representation.
+
+## What do these abilities mean:
+
+[German explanation of the different abbilites](https://github.com/hitobito/hitobito/blob/master/doc/architecture/08_konzepte.md#berechtigungen) 
