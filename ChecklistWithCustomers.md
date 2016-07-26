@@ -9,7 +9,11 @@ This is a general Checklist, that helps us throughout the projects to make clear
 ## Basic package:
 
 - [ ] Explain possibilities with custom attributes on people and groups
+- [ ] Define the URL of the live system (usually a subdomain like db.jubla.ch, important this subdomain will be the recipient for mailinglists).
+- [ ] Client should do the DNS Entries
+- [ ] Client orders SSL certificate
 - [ ] First Org Workshop (Client shows structures of organizations, explains the roles and the access rights).
+- [ ] Describe the [group-role-structure](Groups-and-Roles)
 - [ ] Second Org Workshop (We show to client how we would structure it).
 - [ ] Third Org Workshop (Clarifications, control if we understood each other.
 - [ ] Courses: define on which layers courses are allowed
