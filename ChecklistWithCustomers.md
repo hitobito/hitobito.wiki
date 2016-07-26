@@ -25,5 +25,12 @@ This is a general Checklist, that helps us throughout the projects to make clear
 - [ ] Which countries should be displayed as default or preferred countries when someone edits contact data?
 - [ ] If this is a non-swiss solution, validation of postal code needs to be more tolerant.
 
+## Milestones
 
-
+- Contract Signing: Let's do it!
+- Kick-Off: Roles defined / Schedule Set
+- Base Package on Integration
+- (Base Package on Production).
+- Custom Features Development Kickoff
+- Custom Features Development Review
+- Custom Features Release on Production
