@@ -2,6 +2,8 @@
 
 Folgende Angaben brauchen wir pro Personenattribut:
 
+Bitte nur ein Github-Issue erstellen und dort alle Attribute festhalten! Für spätere Ergänzungen legen wir einzelne weitere Tickets an. Sowie falls es um spezielle Felder mit Autosuggest oder Relationen zu anderen Modellen geht.
+
 ### [Bezeichung des Attributes]
  
 * **Darstellung**: Einzeiliges Textfeld / Mehrzeiliges Textfeld (wie viele Zeilen) / Radio-Buttons / Dropdown
