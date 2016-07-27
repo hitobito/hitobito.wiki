@@ -8,7 +8,8 @@ Bitte nur ein Github-Issue erstellen und dort alle Attribute festhalten! Für sp
  
 * **Darstellung**: Einzeiliges Textfeld / Mehrzeiliges Textfeld (wie viele Zeilen) / Radio-Buttons / Dropdown
 * **Validierungsregeln**: Text / nur Zahl / Maximallänge? / E-Mailadresse?
-* **Besonderheiten?**: ?
+* **Besonderheiten**:
+* **Mehrsprachigkeit**: Übersetzen (geht nur wenn die Attribute eine fixierte Auswahl sind) / Nicht übersetzen (z. B. bei Anrede will ich, dass ich eine Anrede aus allen Sprachen auswählen kann).
 * **Wo Berücksichtigen?:**
   * CSV Adressliste: Ja / Nein (Normale Adressliste)
   * CSV Export _Alle Angaben_: Ja / Nein (Empfehlung: Immer Ja)
@@ -22,7 +23,8 @@ Template für copy&paste:
     ### Bezeichnung
     * **Darstellung**: Einzeiliges Textfeld / Mehrzeiliges Textfeld (wie viele Zeilen) / Radio-Buttons / Dropdown
     * **Validierungsregeln**: Text / nur Zahl / Maximallänge? / E-Mailadresse?
-    * **Besonderheiten?**: ?
+    * **Besonderheiten**: ?
+    * **Mehrsprachigkeit**: Übersetzen (geht nur wenn die Attribute eine fixierte Auswahl sind) / Nicht übersetzen (z. B. bei Anrede will ich, dass ich eine Anrede aus allen Sprachen auswählen kann).
     * **Wo Berücksichtigen?:**
       * CSV Adressliste: Ja / Nein (Normale Adressliste)
       * CSV Export _Alle Angaben_: Ja / Nein (Empfehlung: Immer Ja)
