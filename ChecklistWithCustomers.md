@@ -36,6 +36,7 @@ This is a general Checklist, that helps us throughout the projects to make clear
 
 ## Milestones Base Package on Production
 
+- [ ] org configures [DNS](DNS) Entry
 - [ ] /sys adds [certificate](SSL-Zertifikate)
 
 ## Custom Features Development Kickoff
