@@ -34,6 +34,10 @@ This is a general Checklist, that helps us throughout the projects to make clear
 - [ ] Which countries should be displayed as default or preferred countries when someone edits contact data?
 - [ ] If this is a non-swiss solution, validation of postal code needs to be more tolerant.
 
+## ToDos on Development side
+
+- [ ] Setup Integration and Production Environment [Puzzle Project Setup Documentation (internal)](https://twiki.puzzle.ch/bin/view/Hitobito/ProjektSetup)
+
 ## Milestones Base Package on Production
 
 - [ ] org configures [DNS](DNS) Entry
