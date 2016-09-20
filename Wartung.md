@@ -1,0 +1,3 @@
+- Bei Wartung an den Applikationen / Server, erscheint eine spezielle Ruby on Rails Wartungsseite.
+- Applikationsverantwortliche werden im Voraus über geplante Wartung informiert.
+- In hitobito kann eine Person mit Admin-Berechtigung einen Text hinterlegen, der beim Login Fenster erscheint (unter Admin / Texte / Login-Informationen)
