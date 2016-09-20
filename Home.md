@@ -3,6 +3,8 @@
 # Processes
 
 * [Collaborative Development](Collaborative-Development)
+* [Neues Paket für Kunde](Kundenpaket)
+* [Wartung](Wartung)
 
 # Community Meetings
 
