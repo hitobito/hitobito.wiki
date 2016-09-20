@@ -1,0 +1,1 @@
+* Am Anfang informieren, was die Neuerung sind, die sie mit einem Update des Cores erhalten werden.
