@@ -10,8 +10,8 @@ Für ein Projekt müssen jeweils zwei Teile übersetzt werden:
 
 Die Texte enthalten teilweise Platzhalter, welche mit Prozentzeichen und geschweiften Klammern eingefügt werden: %{placeholder}. Diese Platzhalter sind in der Regel englische Wörter und dürfen NICHT übersetzt werden, müssen also genau so in die anderen Sprachen übernommen werden. Ansonsten treten in der laufenden Applikation Fehler auf.
 
-Gewisse Texte enthalten ebenfalls HTML Tags in eckigen Klammern: <b>. Diese dienen oft zur Formatierung der Texte und sollten bei den entsprechenden Teilen ebenfalls genau so übernommen werden. Auf jedes öffnende Tag (<b>) muss zwingend ein entsprechendes schliessendes Tag mit Schrägstrich folgen (</b>).
+Gewisse Texte enthalten ebenfalls HTML Tags in eckigen Klammern: `<b>`. Diese dienen oft zur Formatierung der Texte und sollten bei den entsprechenden Teilen ebenfalls genau so übernommen werden. Auf jedes öffnende Tag (`<b>`) muss zwingend ein entsprechendes schliessendes Tag mit Schrägstrich folgen (`</b>`).
 
 ## Wie kann ich meine Übersetzungen kontrollieren.
 
-Wenn alles richtig konfiguriert ist, werden die Übersetzungen von Transifex jeden Tag für die Integrationsumgebung übernommmen. Falls nicht kontakierst du support@hitobito.com
+Wenn alles richtig konfiguriert ist, werden die Übersetzungen von Transifex jeden Tag für die Testumgebung/Integrationsumgebung übernommmen. Falls nicht kontaktierst du. du support@hitobito.com
