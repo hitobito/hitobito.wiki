@@ -40,8 +40,10 @@ This is a general Checklist, that helps us throughout the projects to make clear
 
 ## Milestones Base Package on Production
 
+- [ ] Agree on Go Live Date (having made sure, that everything is ready)
 - [ ] org configures [DNS](DNS) Entry
 - [ ] /sys adds [certificate](SSL-Zertifikate)
+
 
 ## Custom Features Development Kickoff
 ## Custom Features Development Review
