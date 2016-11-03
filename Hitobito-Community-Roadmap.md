@@ -10,7 +10,7 @@ Idee ist, dass alle Organisationen ihre Themen auflisten:
 # Jubla
 
 
-# PBS
+# PBS - Pfadibewegung Schweiz
 ## kurzfristig: geplant bis Ende 2016
 https://github.com/hitobito/hitobito/milestone/5
 * Personen endgültig löschen sowie Personen ohne Rolle einfach wiederfinden
