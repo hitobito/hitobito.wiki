@@ -5,7 +5,7 @@ Folgende zwei Einträge müssen in den DNS Server ihrer Organisation (find out o
     1.)
     Domain Name: hitobito.org.com
     Type: A
-    IP Address: 195.141.112.18
+    IP Address: 195.141.112.XX <- von sys anfragen unterscheidet sich für jede instanz
 
     2.)
     MX-Record: hitobito.org.com
