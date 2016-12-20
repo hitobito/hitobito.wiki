@@ -14,9 +14,12 @@ Uns ist klar, dass dies noch keine ideale Lösung ist, eine Verbesserung wird hi
 
 ## Tags
 
+![](https://media.giphy.com/media/26hirEvB88IsRJ9qE/giphy.gif)
+
 * Mit Tags kann man beliebig zusätzlich Personen markieren.
 * Tags werden gruppiert dargestellt, wenn man sie wie folgt schreibt: `Verantwortlich: Roland, Newsletter: Elternbrief, Newsletter: Allgemein`
 * Ab Version 1.13 können Tag importiert und exportiert werden.
+* Ab Version 1.14 können Tags in Abos berücksichtigt werden.
 * Es gelten die gleichen Berechtigungen wie für die Personennotizen.
 
 ## Berechtigung
