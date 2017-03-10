@@ -47,4 +47,10 @@ This is a general Checklist, that helps us throughout the projects to make clear
 
 ## Custom Features Development Kickoff
 ## Custom Features Development Review
+## Abnahme von neuen Features & Übersetzungen
+
+- Explain mailtrap
+- Explain transifex
+- let them know where to comment
+
 ## Custom Features Release on Production
