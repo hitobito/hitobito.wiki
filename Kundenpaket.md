@@ -1,8 +1,8 @@
 ## Vorbereitung Umsetzer
 
 * Am Anfang informiert der Kundenprojektverantwortlicher, was die Neuerung sind, die sie mit einem Update des Cores erhalten werden.
-* Der Kundenprojektverantwortliche sieht aktuelle Pullrequests auf Core an -> Issue dazu erfassen, falls nicht vorhanden
-* Der Kundenprojektverantwortliche prüft aktuelle Pullrequests auf dem Wagon des Kunden ->  Issues dazu erfassen falls nicht vorhanden.
+* Der Kundenprojektverantwortliche sieht aktuelle Pullrequests auf Core an
+* Der Kundenprojektverantwortliche prüft aktuelle Pullrequests auf dem Wagon des Kunden
 
 ## Gemeinsames Vorgehen
 
@@ -12,3 +12,4 @@
 * Der Product Owner kann aufgrund der Aufwände repriorisieren
 * Entwickler programmiert die Anpassungen.
 * Der Product Owner nimmt die Anpassungen zeitnah (innerhalb von zwei Wochen) ab.
+
