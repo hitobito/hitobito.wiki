@@ -4,6 +4,7 @@ Ein Issue ist ready:
 * wenn die relevanten Diskussionpunkte im Issue reflektiert sind.
 * wenn der Lösungsvorschlag komplett im Issue beschrieben ist.
 * wenn für Entwickler klar ersichtlich ist um welche Views / Models es geht
+* wenn es zu viele Diskussionen und hin und her gegeben hat, lieber ein neues Ticket anlegen.
 
 ## Ausschauen nach
 
