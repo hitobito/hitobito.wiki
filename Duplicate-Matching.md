@@ -9,7 +9,7 @@ Folgende Strategien werden darauf angewandt:
 
 ## Matching über Personendaten
 
-Wenn Vorname, Nachname und Firmenname übereinstimmen... (Ist ein Feld leer, so wird ignoriert. Beispiel `Firmenname: 20min Vorname: Roland` matched mit `Firmenname: 20min: Vorname: `
+Wenn Vorname, Nachname und Firmenname übereinstimmen... (Ist ein Feld leer, so wird ignoriert. Beispiel `Firmenname: 20min Vorname: Roland` matched mit `Firmenname: 20min: Vorname: ''` dass kann zu verwirrendem Verhalten fürhen, siehe [Issue 238](https://github.com/hitobito/hitobito/issues/238#issuecomment-301039255))
 
 ... dann wird geprüft, ob sich die PLZ oder das Geburtsdatum unterscheiden.
 
