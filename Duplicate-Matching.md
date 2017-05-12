@@ -2,14 +2,14 @@ Beim Import versucht hitobito bestehende Datensätze mit neu importierten abzugl
 
 Folgende Strategien werden darauf angewandt:
 
-## Matching über E-Mailadresse oder Personennummer
+## Matching über E-Mailadresse oder Personennummer
 
 - Wenn die primäre Email-Adresse übereinstimmt ist ein Duplikat
 - Bei Insieme Wagon: Wenn die Personennummer / Adressnummer übereinstimmt ist es ein Duplikat
 
 ## Matching über Personendaten
 
-Wenn Vorname, Nachname und Firmenname exakt übereinstimmen...
+Wenn Vorname, Nachname und Firmenname übereinstimmen... (Ist ein Feld leer, so wird ignoriert. Beispiel `Firmenname: 20min Vorname: Roland` matched mit `Firmenname: 20min: Vorname: `
 
 ... dann wird geprüft, ob sich die PLZ oder das Geburtsdatum unterscheiden.
 
