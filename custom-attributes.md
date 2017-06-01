@@ -11,9 +11,8 @@ Bitte nur ein Github-Issue erstellen und dort alle Attribute festhalten! Für sp
 * **Besonderheiten**:
 * **Mehrsprachigkeit**: Übersetzen (geht nur wenn die Attribute eine fixierte Auswahl sind) / Nicht übersetzen (z. B. bei Anrede will ich, dass ich eine Anrede aus allen Sprachen auswählen kann).
 * **Wo Berücksichtigen?:**
-  * CSV Adressliste: Ja / Nein (Normale Adressliste)
-  * CSV Export _Alle Angaben_: Ja / Nein (Empfehlung: Immer Ja)
-  * CSV Export bei Abos: Ja/Nein (Nur aufnehmen, falls dies Info im Zusammenhang mit Newsletterversänden Sinn macht)
+  * Export _Adressliste_ / Export _Abo_: Ja / Nein (Normale Adressliste)
+  * Export _Alle Angaben_: Ja / Nein (Empfehlung: Immer Ja)
   * JSON API Index: Ja / Nein (Schnittstelle Auflistung von Personen, braucht es dort das Attribut?)
   * JSON API Index: Ja / Nein (Schnittstelle Detailinformation einer Personen, braucht es dort das Attribut? Empfehlung Ja)
   * Auffindbarkeit in Volltextsuche: Ja / Nein (Soll das Attribut berücksichtig werden, wenn ich die Volltextsuche oben rechts benutze?)
