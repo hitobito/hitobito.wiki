@@ -1,9 +1,13 @@
 Die Abnhahme von Issues durch den Kunden geht wie folgt.
 
-- Alle Issues im Status implemented werden vom Kunden kontrolliert.
+
+## Kommentar Abnahme
+
+```
+@XXX bitte Abnehmen, du kannst es ausprobieren auf: http://XXX.puzzle.ch:
+
 - Wenn alles OK ist: Bemerkung "OK, abgenommen" hinterlegen.
 - Wenn nicht OK, Bemerkung "Nicht OK: " und was inkorrekt ist.
-- Abgenommene Issues werden von hitobito auf Resolved gestellt.
 
 Auf den Integrationsumgebungen werden keine echten Mails verschickt, diese werden an https://mailtrap.io verschickt und können dort überprüft werden.
 
