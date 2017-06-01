@@ -10,6 +10,7 @@ Die Abnhahme von Issues durch den Kunden geht wie folgt.
 - Wenn nicht OK, Bemerkung "Nicht OK: " und was inkorrekt ist.
 
 Auf den Integrationsumgebungen werden keine echten Mails verschickt, diese werden an https://mailtrap.io verschickt und können dort überprüft werden.
+```
 
 ## Tipps:
 
