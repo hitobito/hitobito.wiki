@@ -1,25 +1,37 @@
-# Vorgehen für kollaborative Erweiterungen von hitobito
+## Ausgangslage und Ziele
 
-Process Under Contstruction
+Die Kundencommunity von hitobito bestimmt und  finanziert die Weiterentwicklung der Gemeinschaftslösung. Dafür haben die meisten Kunden einen Betrag im ordentlichen Budget reserviert. Um grössere Erweiterungen möglichst gemeinsam zu  finanzieren, sollen die Anforderungen dafür frühzeitig besprochen und geplant werden. Der Prozess dazu wird hier beschrieben.
 
-## Kontinuierlich
+## Jahresplan
 
-- Jede Person darf auf Github Erweiterungs- und Änderungswünsche einbringen, am besten auf dem Hauptrepo https://github.com/hitobito/hitobito
-- Gibt eine Partnerorganisation an, dass sie eine Erweiterung angehen will, wird das Issue um das [Tag "under consideration"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22under+consideration%22) erweitert.
-- Jeden Monat werden alle neuen Issues, welche nicht nur für genau eine Organisation passen, per Newsletter kommuniziert.
+Aufgrund der Termine der beteiligten Organisationen für die Eingabe und Freigabe der Budgets ergibt sich der Zeitpunkt für die Planungsmeetings der Community:
 
-## Release Vorgehen
+* **Quartal 1**: Entscheidungs ndung für die Budget-Eingabe der Anforderungen für das Folgejahr
+* **Quartal 4**: Freigabe und Planung Aufträge Folgejahr, De nition der gemeinsamen Anforderungen für das übernächste Jahr 
 
-Hitobito kommuniziert jedes Jahr die geplanten Release Dates.
+Noch einzufügen ist eine Telefonkonferenz Mitte Jahr für den Austausch zu operativen Angelegenheiten.
 
-### ca. 2 Monate vor Entwicklungsstart
+## Realisierung der Anforderungen 
 
-- Interessierte Partnerorganisationen werden festgehalten mit dem Tag interest-[org] z. B. [interest-pbs](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22interest-pbs%22)
-- hitobito-org organisieren ein Meeting, wo der Umfang / Inhalt der Erweiterung definiert wird 
-- Die Erweiterung wird von hitobito AG konzipiert ([Tag "concept-creation"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22concept+creation%22)), ausser bei sehr einfachen Themen, wird ein [Meilenstein](https://github.com/hitobito/hitobito/milestones) zum Thema angelegt, der Hauptstory wird zudem das [Tag "Epic"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22epic%22) vergeben
-- hitobito-org macht eine Schätzung.
+### 1. Finanzierung
 
-### ca. 1 Monat vor Entwicklungsstart
+Die Finanzierung der Features erfolgt auf freiwilliger Basis entsprechend dem Bedarf und der Möglichkeiten der jeweiligen Organisation. Auf das Definieren eines Verteilschlüssels wird vorerst verzichtet.
 
-- Finanzierung wird gemeinsam geklärt, inkl. Entscheidungsträger ([Tag "ready"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready%22))
-- Wenn Issues finanziert sind, werden sie als **Planned** getagged und einem Meilenstein für den Release zugeordnet ([Tag "planned"](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22planned%22)).
+Der Aufwand für die Umsetzung der einzelnen Features sowie die bereits gesprochenen Beträge wird transparent dokumentiert.
+
+### 2. Planung
+
+An der Realisierung der Anforderungen sind in der Regel andere Personen beteiligt als am übergreifenden Planungsprozess. Die Zusammenstellung der Teams sowie die Planung der Umsetzung ist am Tre en im Q4 zu initiieren.
+
+### 3. Dokumentation
+
+Die Weiterentwicklungen an hitobito werden frühzeitig an die Community kommuniziert, damit diese die Informationen intern weiterleiten können. Die zeitliche Abfolge ist mit den ersten konkreten Umsetzungen zu planen und zu dokumentieren.
+
+Dokumentiert werden die Anliegen mit Issues hier auf Github, bei umfassenderen Modulen stellen wir eine Zusammenfassung als PDF zur Verfügung.
+
+Auf den einzelnen Githubissues, halten wir die interessierten Kunden mit einem Tag fest: interest-[org] z. B. [interest-pbs](https://github.com/hitobito/hitobito/issues?q=is%3Aopen+is%3Aissue+label%3A%22interest-pbs%22)
+
+
+### 4. Sonstige Weiterentwicklung
+
+Weiterentwicklungen von Hackdays oder kleinere Verbesserungen aus der übrigen Community werden nach Möglichkeit in die Planung der Releases miteinbezogen, können aber auch unabhängig released werden. Wartungsarbeiten und individuelle Erweiterungen erfolgen im Rahmen der entsprechenden Verträge und Aufträge.
