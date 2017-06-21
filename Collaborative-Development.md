@@ -6,6 +6,8 @@ Die Kundencommunity von hitobito bestimmt und  finanziert die Weiterentwicklung 
 
 Aufgrund der Termine der beteiligten Organisationen für die Eingabe und Freigabe der Budgets ergibt sich der Zeitpunkt für die Planungsmeetings der Community:
 
+![](https://raw.githubusercontent.com/wiki/hitobito/hitobito/images/process/planung.png)
+
 * **Quartal 1**: Entscheidungs ndung für die Budget-Eingabe der Anforderungen für das Folgejahr
 * **Quartal 4**: Freigabe und Planung Aufträge Folgejahr, De nition der gemeinsamen Anforderungen für das übernächste Jahr 
 
