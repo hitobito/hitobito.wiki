@@ -8,13 +8,13 @@ Aufgrund der Termine der beteiligten Organisationen für die Eingabe und Freiga
 
 ![](https://raw.githubusercontent.com/wiki/hitobito/hitobito/images/process/planung.png)
 
-* **Quartal 1**: Entscheidungs ndung für die Budget-Eingabe der Anforderungen für das Folgejahr
+* **Quartal 1**: Entscheidungsfindung für die Budget-Eingabe der Anforderungen für das Folgejahr
 * **Quartal 4**: Freigabe und Planung Aufträge Folgejahr, De nition der gemeinsamen Anforderungen für das übernächste Jahr 
 
 Die nächsten Meetings:
 
-- 8. November 2017 um 19:15
-- 14. März 2018 um 18:45
+- `8. November 2017` um 19:15
+- `14. März 2018` um 18:45
 
 
 Noch einzufügen ist eine Telefonkonferenz Mitte Jahr für den Austausch zu operativen Angelegenheiten.
