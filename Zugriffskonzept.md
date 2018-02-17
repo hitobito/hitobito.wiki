@@ -1,4 +1,4 @@
-# Personen
+# Strukturbasierte Zugriffsrechte
 
 ## Karin ist Geschäftsleiter direkt im Dachverband
 
@@ -9,3 +9,8 @@
 ## Anna leitet eine Ortsgruppe
 
 ## Jonas ist Mitglied innerhalb einer Gruppe in der Ortsgruppe
+
+
+# Rechte in Anlässen (Lagern, Kursen)
+
+# Spezialfall Contact_Data
