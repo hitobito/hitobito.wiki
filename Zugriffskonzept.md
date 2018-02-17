@@ -5,8 +5,8 @@
 ### Karin sehen:  
 
 ## Luca ist ein Mitglied in einem Gremium im Dachverband
-Luca sieht: ### 
-Luca sehen: ### 
+### Luca sieht: 
+### Luca sehen:
 
 ## Petra leitet ein Gremium im Kantonalverband / Regionalverband
 ### Petra sieht: 
