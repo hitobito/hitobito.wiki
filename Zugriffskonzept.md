@@ -1,7 +1,7 @@
 # Strukturbasierte Zugriffsrechte
 
 ## Karin ist Geschäftsleiter direkt im Dachverband
-_technisch: layer_and_below_full inkl. contactData_
+_technisch: layer_and_below_full direkt in Dachverband, inkl. contactData_
 ### Karin sieht: 
 Karin hat vollen Zugriff auf ihrer Ebene und alle darunter liegenden Ebenen. Dadurch kann sie alle Personen im Dachverband, in Regionen und auf oberster Ebene der Ortsgruppen sehen und ändern. 
 Nicht sichtbar und änderbar sind für sie alle Personen, die innerhalb einer Ortsgruppe, also in einer Untergruppe unter der Ortsgruppe, aufgehängt sind. 
@@ -12,12 +12,14 @@ Karin ist für alle anderen Personen mit Rechte innerhalb der Ebene des Dachverb
 Auf Grund der kontaktrelevanz von Karin's Rolle ist sie ebenfalls für alle anderen kontaktrelevanten Rollen sichtbar. 
 
 ## Luca ist ein Mitglied in einem Gremium im Dachverband
-_technisch: layer_full_
+_technisch: group_read in Gremium ohne ContactData_
 ### Luca sieht: 
+Luca sieht alle Mitglieder und Leitung innerhalb des Gremiums. Sonst sieht er niemanden ausserhalb des Gremiums. 
 ### Luca sehen:
+Luca ist für Personen mit vollen Rechten (_layer_full_ oder _layer_and_below_full_) für die Dachverbandsebene sicht- und änderbar. Zusätzlich kann die Leitung innerhalb seines Gremiums seine Daten einsehen und ändern (_group_full_). Seine Kollegen mit gleicher Rolle im Gremium sehen seine Daten, können diese aber nicht ändern (_group_read_)
 
 ## Maria hat eine einfache Rolle in der Region
-_technisch: group_read_
+_technisch: group_read inkl. ContactData_
 ### Maria sieht
 ### Maria sehen
 
