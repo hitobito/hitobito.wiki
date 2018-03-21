@@ -5,7 +5,7 @@ Doodles for next community meeting:
 * Q4/2018: https://doodle.com/poll/ydnmung8rgzp89n2
 * Q1/2019: https://doodle.com/poll/kpdip6yukhi65qck
 
-
+## Meeting Notes
 
 * [Community Meeting 14.3. 2018- Bern, Switzerland](Community-Meeting-2018-1)
 * [Community Meeting 4 - 13. July 2016 - Bern, Switzerland](Community-Meeting-4)
