@@ -57,4 +57,4 @@ Mit individuellen Themen abgleichen: PBS gemäss separatem Protokoll, Jubla samm
 * Blasmusikverband gewonnen
 * Zeilenwerk setzt Projekt für GLP um
 * Institut für WI der Uni Bern hat eine eigene Instanz für sich und CH Open
-* 29. und 30. September findet ein nächster PBS Hackathon statt - Meeting pbs/htb im August vereinbaren
+* Am 29. und 30. September findet ein nächster PBS Hackathon statt - Meeting pbs/htb im August vereinbaren
