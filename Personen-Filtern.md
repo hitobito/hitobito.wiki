@@ -15,7 +15,7 @@ Unter `weitere Ansichten` `Neuer Filter` wählen.
 
 ### Auswählen, ob du nur auf der aktuellen Ebene / Gruppe suchen willst. 
 
-<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/RolandStuder/folders/Jing/media/c6812a37-d718-4a08-8544-35df1ae7c41e/00000007.png"><img class="embeddedObject" src="https://content.screencast.com/users/RolandStuder/folders/Jing/media/c6812a37-d718-4a08-8544-35df1ae7c41e/00000007.png" width="552" height="197" border="0" /></a>
+<a href="https://content.screencast.com/users/RolandStuder/folders/Jing/media/c6812a37-d718-4a08-8544-35df1ae7c41e/00000007.png"><img class="embeddedObject" src="https://content.screencast.com/users/RolandStuder/folders/Jing/media/c6812a37-d718-4a08-8544-35df1ae7c41e/00000007.png" width="552" height="197" border="0" /></a>
 
 ### Wähle aus Personen mit welchen Rollen du sehen willst.
 
