@@ -4,11 +4,17 @@
 
 technisch: `layer_and_below_full` direkt in Dachverband, inkl. `contact_data`
 
+
 ### Karin sieht: 
+
+![](http://hitobito.com/images/berechtigungskonzept/TopLayerFullRestrained.png)
+
 Karin hat vollen Zugriff auf ihrer Ebene und alle darunter liegenden Ebenen. Dadurch kann sie alle Personen im Dachverband, in Regionen und auf oberster Ebene der Ortsgruppen sehen und ändern. 
 Nicht sichtbar und änderbar sind für sie alle Personen, die innerhalb einer Ortsgruppe, also in einer Untergruppe unter der Ortsgruppe, aufgehängt sind. 
 Da Karin's Rolle als kontaktrelevant geführt ist (sog. ContactData-Flag, siehe unten), kann sie alle anderen Personen mit Kontaktrelevanz sehen, unabhängig von deren Position innerhalb der Struktur. 
+
  
+
 ### Karin sehen:  
 Karin ist für alle anderen Personen mit Rechte innerhalb der Ebene des Dachverbands sichtbar. 
 Auf Grund der Kontaktrelevanz von Karin's Rolle ist sie ebenfalls für alle anderen kontaktrelevanten Rollen sichtbar. 
@@ -18,16 +24,22 @@ Auf Grund der Kontaktrelevanz von Karin's Rolle ist sie ebenfalls für alle ande
 technisch: `group_read` in Gremium ohne `contact_data`
 
 ### Luca sieht: 
+
+![](http://hitobito.com/images/berechtigungskonzept/TopLayerSubgroup.png)
+
 Luca sieht alle Mitglieder und Leitung innerhalb des Gremiums. Sonst sieht er niemanden ausserhalb des Gremiums. 
 
 ### Luca sehen:
 Luca ist für Personen mit vollen Rechten (_layer_full_ oder _layer_and_below_full_) für die Dachverbandsebene sicht- und änderbar. Zusätzlich kann die Leitung innerhalb seines Gremiums seine Daten einsehen und ändern (_group_full_). Seine Kollegen mit gleicher Rolle im Gremium sehen seine Daten, können diese aber nicht ändern (_group_read_)
 
-## Maria hat eine einfache Rolle in der Region
+## Maria hat eine Rolle in der Region
 
 technisch: `group_read` inkl.`contact_data`
 
 ### Maria sieht
+
+![](http://hitobito.com/images/berechtigungskonzept/MidlayerGroup.png)
+
 Maria kann alle Mitglieder ihrer Gruppe sehen, also alle Mitarbeitenden auf Regionsebene. 
 Da Maria's Rolle als kontaktrelevant geführt ist (sog. ContactData-Flag, siehe unten), kann sie alle anderen Personen mit Kontaktrelevanz sehen, unabhängig von deren Position innerhalb der Struktur. 
 ### Maria sehen
@@ -39,6 +51,9 @@ Auf Grund der Kontaktrelevanz von Maria's Rolle ist sie ebenfalls für alle ande
 technisch: `layer_read` inkl. `contact_data`
 
 ### Petra sieht: 
+
+![](http://hitobito.com/images/berechtigungskonzept/MidlayerFull.png)
+
 
 Petra sieht alle Personen in der Region inkl. Personen in allfälligen Untergruppen. Sie sieht jedoch keine Personen in Ortsgruppen, welche der Region angehängt sind. 
 Da Petra's Rolle als kontaktrelevant geführt ist (sog. ContactData-Flag, siehe unten), kann sie alle anderen Personen mit Kontaktrelevanz sehen, unabhängig von deren Position innerhalb der Struktur. 
@@ -53,6 +68,9 @@ technisch: `layer_full` incl. `contact_data`
 
 ### Anna sieht
 
+![](http://hitobito.com/images/berechtigungskonzept/LowLayerFull.png)
+
+
 Anna sieht alle Personen innerhalb der Ortsgruppe. 
 Da Anna's Rolle als kontaktrelevant geführt ist (sog. ContactData-Flag, siehe unten), kann sie alle anderen Personen mit Kontaktrelevanz sehen, unabhängig von deren Position innerhalb der Struktur. 
 
@@ -63,8 +81,13 @@ Zudem können ihre Kolleginnen und Kollegen innerhalb der Ortsgruppe ihre Daten 
 Auf Grund der Kontaktrelevanz von Anna's Rolle ist sie ebenfalls für alle anderen kontaktrelevanten Rollen sichtbar. 
 
 ## Franz leitet eine Einheit innerhalb einer Ortsgruppe
+
 technisch: `layer_read` (ohne `contact_data`)
+
 ### Franz sieht
+
+![](http://hitobito.com/images/berechtigungskonzept/LowLayerFull.png)
+
 Franz sieht alle Personen innerhalb der Ortsgruppe, kann diese aber nicht ändern. 
 ### Franz sehen
 Franz ist für Personen in der Ortsgruppe sichtbar, falls diese das Recht besitzen, Personen innerhalb der ganzen Ebene zu sehen. Personen oberhalb der Ortsgruppe können Franz nicht sehen. 
@@ -72,13 +95,17 @@ Franz ist für Personen in der Ortsgruppe sichtbar, falls diese das Recht besitz
 ## Jonas ist Mitglied innerhalb einer Gruppe in der Ortsgruppe
 technisch: `none`
 ### Jonas sieht
+
+![](http://hitobito.com/images/berechtigungskonzept/LowLayerNone.png)
+
+
 Jonas sieht keine weiteren Personen. 
 ### Jonas sehen
 Jonas ist für Personen in der Ortsgruppe sichtbar, falls diese das Recht besitzen, Personen innerhalb der ganzen Ebene zu sehen. Personen oberhalb der Ortsgruppe können Jonas nicht sehen. 
 
 ## Kumulierung von Rollen innerhalb der Struktur
 
-Die Zugriffe durch mehrere Rollen kumulieren sich. So ist ein Mitglied einer Ortsgruppe, das gleichzeitig in der Region aktiv ist, trotzdem für die Regionsleitung sichtbar,. 
+Die Zugriffe durch mehrere Rollen kumulieren sich. So ist ein Mitglied einer Ortsgruppe, das gleichzeitig in der Region aktiv ist, trotzdem für die Regionsleitung sichtbar. 
 
 ## Daten in Anlässen (Lagern, Kursen)
 
