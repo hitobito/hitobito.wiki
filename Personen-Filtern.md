@@ -19,12 +19,12 @@ Unter `weitere Ansichten` `Neuer Filter` wählen.
 
 ### Wähle aus Personen mit welchen Rollen du sehen willst.
 
-<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/RolandStuder/folders/Jing/media/64c6ad05-1a4e-4b77-a42e-b3f3b5c98528/00000009.png"><img class="embeddedObject" src="https://content.screencast.com/users/RolandStuder/folders/Jing/media/64c6ad05-1a4e-4b77-a42e-b3f3b5c98528/00000009.png" width="555" height="731" border="0" /></a>
+<a href="https://content.screencast.com/users/RolandStuder/folders/Jing/media/64c6ad05-1a4e-4b77-a42e-b3f3b5c98528/00000009.png"><img class="embeddedObject" src="https://content.screencast.com/users/RolandStuder/folders/Jing/media/64c6ad05-1a4e-4b77-a42e-b3f3b5c98528/00000009.png" width="555" height="731" border="0" /></a>
 
 z. B. alle Leiter von Gremien/Projektgruppen
 
 ### Zeige die Suchresultate
 
-<!-- copy and paste. Modify height and width if desired. --> <a href="https://content.screencast.com/users/RolandStuder/folders/Jing/media/76e0ddd3-307b-4b6b-937e-063d43de61a4/00000010.png"><img class="embeddedObject" src="https://content.screencast.com/users/RolandStuder/folders/Jing/media/76e0ddd3-307b-4b6b-937e-063d43de61a4/00000010.png" width="627" height="131" border="0" /></a>
+<a href="https://content.screencast.com/users/RolandStuder/folders/Jing/media/76e0ddd3-307b-4b6b-937e-063d43de61a4/00000010.png"><img class="embeddedObject" src="https://content.screencast.com/users/RolandStuder/folders/Jing/media/76e0ddd3-307b-4b6b-937e-063d43de61a4/00000010.png" width="627" height="131" border="0" /></a>
 
 Du kannst Filter speichern, sie stehen allen anderen Personen auch zur Verfügung.
