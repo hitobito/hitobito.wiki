@@ -71,6 +71,3 @@ Im Kontext einer "Gruppe", wenn über die Gruppenhierarchie zur Person navigiert
 # Spezialfall Contact_Data
 Ist die Rolle einer Person als kontaktrelevant markiert, so hat diese Person auf alle anderen Personen mit kontaktrelevanten Rollen Zugriff. Gleichzeitig ist sie auch für alle anderen Personen mit kontaktrelevanten Rollen sichtbar. 
 Dies umfasst Rollen, welche häufig im Austausch mit Personen aus anderen Ortsgruppen stehen. 
-
-# Rollenübersicht
---> Mandatenspezifisch
