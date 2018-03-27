@@ -2,6 +2,12 @@
 
 **Join our Forum https://hitobito.discoursehosting.net/**
 
+# Anleitungen
+
+Wir bauen unser Anleitungen hier auf. Jeder darf gerne beitragen:
+
+* [Personen filtern](Personen-filtern)
+
 # Processes
 
 * [Collaborative Development](Collaborative-Development)
