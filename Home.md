@@ -7,6 +7,7 @@
 Wir bauen unser Anleitungen und Dokumentation hier auf. Jeder darf gerne beitragen:
 
 * [Personen filtern](Personen-filtern)
+* [Zugriffs- / Berechtigungskonzept](Zugriffskonzept)
 
 # Processes
 
