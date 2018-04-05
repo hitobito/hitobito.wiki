@@ -17,3 +17,7 @@ As the project is fairly complex, there are some things to look out for.
 ## If you contribute to a wagon
 
 * If you made any changes to roles / permissions of a wagon of an organization, please update the `README.doc` with the new output of `rake hitobito:roles`
+
+## Good to know
+
+* The alerts `AVOID eager loading detected` are an indicatios of queries that can be optimized, but the warnings are not necessarily true, you can ignore them
