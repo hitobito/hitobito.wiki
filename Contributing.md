@@ -12,11 +12,11 @@ As the project is fairly complex, there are some things to look out for.
 
 * run all tests, see https://github.com/hitobito/hitobito/blob/master/doc/development/01_setup.md#tests (a simple `rake` does not execute all tests for perfomance reasons).
 * make sure everything is translated (`/config/locales`)
-* add your change to the [Changelog](https://github.com/hitobito/hitobito/blob/master/doc/development/03_guidelines.md#changelogs-f%C3%BChren) 
+* add your change to the [/CHANGELOG.md](https://github.com/hitobito/hitobito/blob/master/doc/development/03_guidelines.md#changelogs-f%C3%BChren) 
 
 ## If you contribute to a wagon
 
-* If you made any changes to roles / permissions of a wagon of an organization, please update the `README.doc` with the new output of `rake hitobito:roles`
+* If you made any changes to roles / permissions of a wagon of an organization, please update the `README.rdoc` with the new output of `rake hitobito:roles`
 
 ## Good to know
 
