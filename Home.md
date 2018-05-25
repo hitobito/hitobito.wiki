@@ -17,6 +17,7 @@ Wir bauen unser Anleitungen und Dokumentation hier auf. Jeder darf gerne beitrag
 * [Collaborative Development](Collaborative-Development)
 * [Neues Paket für Kunde](Kundenpaket)
 * [Wartung](Wartung)
+* [Support](Support)
 
 # Community Meetings
 
