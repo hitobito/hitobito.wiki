@@ -1,6 +1,6 @@
 Für Mailversände und das Verwalten von Abonnementen könnt ihr entsprechende Verteilerlisten erfassen.
 
-##Neues Abo erstellen
+## Neues Abo erstellen
 Mit den nötigen Berechtigungen könnt ihr im Tab "Abos" ein neues Abo erstellen.
 
 > Bild noch einpflegen
@@ -9,7 +9,7 @@ In einem zweiten Schritt gilt es noch, die Empfänger dieses Abos zu bestimmen. 
 
 Abos können auch für Teilnehmende von Anlässen oder Personen mit einem bestimmten Tag erstellt werden.
 
-##Mailversände
+## Mailversände
 Wenn ihr für das vorliegende Beispiel eine Einladung an alle Mitglieder der Region Bern versenden möchtet, könnt ihr diese an die gewählte E-Mail-Adresse senden. hitobito wird diese danach an die ausgewählten Rollen, Anlässe etc "weiterleiten". 
 
 ##Etiketten drucken
