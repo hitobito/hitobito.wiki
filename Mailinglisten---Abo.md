@@ -19,7 +19,7 @@ In einem zweiten Schritt gilt es noch, die Empfänger dieses Abos zu bestimmen. 
 ## Mailversände
 Wenn ihr für das vorliegende Beispiel eine Einladung an alle Mitglieder der Region Bern versenden möchtet, könnt ihr diese an die gewählte E-Mail-Adresse senden. hitobito wird diese danach an die damit verknüpften Rollen, Anlässe etc. "weiterleiten". 
 
-##Etiketten drucken
+## Etiketten drucken
 Falls ihr ein entsprechendes Etikettenformat definiert habt, könnt ihr diese im Abo unter "Export" auswählen, damit euch für physische Versände die Adressen der gewählten Mitglieder exportiert werden.
 
 
