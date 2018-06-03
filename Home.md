@@ -25,4 +25,5 @@ Wir bauen unser Anleitungen und Dokumentation hier auf. Jeder darf gerne beitrag
 
 # Communication
 
+* [Konzept](Concept)
 * [Texte und Textbausteine](Texts)
