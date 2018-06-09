@@ -8,6 +8,7 @@ Wir bauen unser Anleitungen und Dokumentation hier auf. Jeder darf gerne beitrag
 
 * [Rollen](Rollen)
 * [Personen filtern](Personen-filtern)
+* [Tags](Tags)
 * [Abos/Mailinglisten](Mailinglisten---Abo)
 * [Rechnungen](Rechnungen)
 * [Zugriffs- / Berechtigungskonzept](Zugriffskonzept)
