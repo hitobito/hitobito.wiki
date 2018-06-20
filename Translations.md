@@ -8,7 +8,7 @@ Für ein Projekt müssen jeweils zwei Teile übersetzt werden:
 
 ## Minieinführung zu Transifex
 
-<!-- copy and paste. Modify height and width if desired. --> <object id="scPlayer" width="1306" height="919" type="application/x-shockwave-flash" data="https://content.screencast.com/users/RolandStuder/folders/Jing/media/04b5143f-cd25-4218-92a0-39eb22a2200b/jingswfplayer.swf" > <param name="movie" value="https://content.screencast.com/users/RolandStuder/folders/Jing/media/04b5143f-cd25-4218-92a0-39eb22a2200b/jingswfplayer.swf" /> <param name="quality" value="high" /> <param name="bgcolor" value="#FFFFFF" /> <param name="flashVars" value="thumb=https://content.screencast.com/users/RolandStuder/folders/Jing/media/04b5143f-cd25-4218-92a0-39eb22a2200b/FirstFrame.jpg&containerwidth=1306&containerheight=919&content=https://content.screencast.com/users/RolandStuder/folders/Jing/media/04b5143f-cd25-4218-92a0-39eb22a2200b/00000028.swf&blurover=false" /> <param name="allowFullScreen" value="true" /> <param name="scale" value="showall" /> <param name="allowScriptAccess" value="always" /> <param name="base" value="https://content.screencast.com/users/RolandStuder/folders/Jing/media/04b5143f-cd25-4218-92a0-39eb22a2200b/" /> Unable to display content. Adobe Flash is required. </object>
+https://www.screencast.com/t/CBDEW3XaI
 
 ## Einige Hinweise:
 
