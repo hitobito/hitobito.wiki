@@ -6,7 +6,7 @@ Für ein Projekt müssen jeweils zwei Teile übersetzt werden:
 * https://www.transifex.com/projects/p/hitobito - dieser Teil wird von allen hitobito Projekten geteilt, er gilt also für alle gleich und darf KEINE organisationsspezifischen Ausdrücke enthalten.
 * und https://www.transifex.com/projects/p/hitobito_[ORGANISATIONSNAME] - hier werden die spezifischen Texte hinterlegt, die nur für genau ihre Organisation gelten.
 
-## Minieinführung zu Transifex
+## Minieinführung zu Transifex (2min)
 
 https://www.screencast.com/t/CBDEW3XaI
 
