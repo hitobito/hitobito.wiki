@@ -1,6 +1,6 @@
 In hitobito kannst du auch Rechnungen erstellen und Debitoren verwalten
 
-Um korrekte Rechnungen zu erstellen, musst du zuerst die Rechnungseinsellungen anpassen:
+Um korrekte Rechnungen zu erstellen, musst du zuerst die Rechnungseinstellungen anpassen:
 
 ## Rechnungseinstellungen anpassen.
 
