@@ -2,7 +2,7 @@ The goal is to meet as a community about twice a year to discuss the vision / th
 
 Doodles for next community meeting:
 
-* Q4/2018: https://doodle.com/poll/ydnmung8rgzp89n2
+* 14.11.2018 in Bern Kontakt andre@hitobito.ch
 * Q1/2019: https://doodle.com/poll/kpdip6yukhi65qck
 
 ## Meeting Notes
