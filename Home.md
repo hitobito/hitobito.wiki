@@ -28,3 +28,8 @@ Wir bauen unser Anleitungen und Dokumentation hier auf. Jeder darf gerne beitrag
 
 * [Konzept](Concept)
 * [Texte und Textbausteine](Texts)
+
+# Checklisten
+
+* [Definition of Done](DefinitionOfDone)
+* [Closing Issues](Checklist-for-closing-Issue)
