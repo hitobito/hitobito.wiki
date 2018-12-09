@@ -1,6 +1,6 @@
 Mit Tags (engl. für Etikett, Schildchen) lassen sich in hitobito Kategorien oder Merkmale auf Personen abbilden.
 
-##Erfassen von Tags
+## Erfassen von Tags
 Beim Erfassen der Tags könnt ihr die Kategorie direkt eingeben oder auch Unterkategorien bilden.
 
 Bsp.: 
@@ -10,5 +10,5 @@ Bsp.:
 
 -> Bild
 
-##Personen mit Tags auswählen
+## Personen mit Tags auswählen
 Aktuell gibt es noch keine Filtermöglichkeiten auf Personenlisten. Ein Entwurf dafür findet ihr hier: https://github.com/hitobito/hitobito/issues/291. Jedoch können bei Mailinglisten Personen mit Tags ausgewählt werden. Näheres dazu https://github.com/hitobito/hitobito/wiki/Mailinglisten---Abo.
