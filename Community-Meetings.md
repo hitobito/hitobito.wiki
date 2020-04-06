@@ -3,12 +3,12 @@ The goal is to meet as a community about twice a year to discuss the vision / th
 Doodles for next community meeting:
 
 * 14.11.2018 in Bern Kontakt andre@hitobito.ch
-* Q1/2019: https://doodle.com/poll/kpdip6yukhi65qck
 
 ## Meeting Notes
 
-* [Community Meeting 14.3. 2018- Bern, Switzerland](Community-Meeting-2018-1)
-* [Community Meeting 4 - 13. July 2016 - Bern, Switzerland](Community-Meeting-4)
+* [Community Meeting 26.11.2020- Bern, Switzerland](Community-Meeting-2019-1)
+* [Community Meeting 14.3.2018- Bern, Switzerland](Community-Meeting-2018-1)
+* [Community Meeting 13. July 2016 - Bern, Switzerland](Community-Meeting-4)
 
 ## Learning aus diesem Community Treffen
 
