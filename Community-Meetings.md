@@ -7,7 +7,7 @@ Doodles for next community meeting:
 ## Meeting Notes
 
 * [Community Meeting 31.03.2020 - Bern, Switzerland](Community-Meeting-2020-1)
-* [Community Meeting 26.11.2020 - Bern, Switzerland](Community-Meeting-2019-1)
+* [Community Meeting 26.11.2019 - Bern, Switzerland](Community-Meeting-2019-1)
 * [Community Meeting 14.3.2018 - Bern, Switzerland](Community-Meeting-2018-1)
 * [Community Meeting 13. July 2016 - Bern, Switzerland](Community-Meeting-4)
 
