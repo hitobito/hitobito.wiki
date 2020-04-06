@@ -16,3 +16,12 @@ David (Jubla)
 Céline (ProNatura)
 Woody (PBS)
 Olivier Brian (Puzzle)
+
+# Inhalt
+
+* Hitobito News
+* Ehemaligenverwaltung
+* Zugang für Eltern / Kinder
+* Varia und nächste Schritte
+
+Ausführliches Protokoll wurde per Mail an die Community verschickt.
