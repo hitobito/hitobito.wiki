@@ -1,1 +1,0 @@
-Neu unter: https://hitobito.readthedocs.io/de/latest/roles.html
