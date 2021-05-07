@@ -1,20 +1,28 @@
-Wir verwenden folgende Tags/Labels fürs Klären von Zugehörigkeiten
+Die Labels werden für hitobito direkt auf [github](https://github.com/hitobito/hitobito/labels) definiert. Die Tickets sind pro Repo definiert. Bei Wagon-Repos müssen die Tickets falls benötigt redundant gepflegt werden.
 
-## Interesse am Issue
+Allgemeine Labels
 
-Farbcode: #835387
+* **bug** Beschreibt ein Fehler im System
+* **consideration** Offene Fragen
+* **core** Umsetzung des Features im Core
+* **details-missing** Offene Frage an PO/Kunde
+* **enhancement** Erweiterung
+* **epic** Übergeordnetes Ticket
+* **estimate-needed** Schätzung für ein Offering notwendig
+* **flaky specs** Test, welche zeitweise fehlschlagen
+* **frontend** Tickets aus dem Frontend
+* **good first issue** Einfaches Ticket, ideal für den Einstieg in hitobito
+* **help wanted** Für die Umsetzung wird Hilfe benötigt
+* **inactive** Nicht mehr aktives Ticket
+* **interest-%Kunde%** Beschreibt welcher Kunde interesse/finanzen für dieses Ticket hat (Farbcode #835387)
+* **invalid** Ungültiges Ticket
+* **on hold** Ticket ohne Priorität oder mit einer direkte Abhängigkeit
+* **ops** Ticket vom Betrieb und optimiertung des Betriebes
+* **security** -> Security improvements
+* **tech** -> Non functional tech improvments
+* **ux** -> Input von UX notwendig
 
-* interest-cevi
-* interest-dsj
-* interest-insieme
-* interest-jubla
-* interest-pbs
-* interest-proNatura
-
-## Funktionsabbildung in Core / Wagon usw
-
-Farbcode: #0052cc
-
-* core
-* wagon-org
-* wagon-youth
+## Automatisch gesetzte Labels 
+Durch gewisse Automatisierung werden einige Labels gesetzt. u.a. von Dependa-bot.
+* **dependencies** Pull requests that update a dependency file 
+* **javascript** Pull requests that update Javascript code 
