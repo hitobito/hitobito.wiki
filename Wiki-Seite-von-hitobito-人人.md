@@ -1,6 +1,6 @@
-**General Information can be found on http://hitobito.com/**
+In dieser Wiki Seite werden zusätzliche öffentliche Informationen zu hitobito gepflegt.
 
-**Join our Forum https://hitobito.discoursehosting.net/**
+Allgemeine Informationen rund um hitobito gibt es auf der Webseite http://hitobito.com/
 
 # Benutzer Dokumentation
 
