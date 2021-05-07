@@ -2,16 +2,16 @@
 
 **Join our Forum https://hitobito.discoursehosting.net/**
 
-# Dokumentation
+# Benutzer Dokumentation
 
 Eine einfache User Dokumentation ist unter https://hitobito.readthedocs.io beschrieben. Diese ist auch Open Source und kann unter https://github.com/hitobito/user_documentation/ erweitert werden. 
 
 Von einigen Kunden sind weiter kundenspezifische Dokumentation vorhanden.
 
-SBV: https://handbuch-hitobito.readthedocs.io/de/latest/ und [Erklär Video](https://www.youtube.com/watch?v=-XPwxKcvS4c&list=UUjGtTWlk8_HvhjCo8eVUmvw&index=13)
-Jubla: http://jubla.ch/datenbank
-PBS: http://info-de.scouts.ch/ oder http://info-fr.scouts.ch/ oder https://pfadi.swiss/it/midata/
-Die Mitte: Wir zur Zeit noch erstellt (Mehrsprachig)
+* SBV: https://handbuch-hitobito.readthedocs.io/de/latest/ und [Erklärvideos](https://www.youtube.com/watch?v=-XPwxKcvS4c&list=UUjGtTWlk8_HvhjCo8eVUmvw&index=13)
+* Jubla: http://jubla.ch/datenbank
+* PBS: http://info-de.scouts.ch/ oder http://info-fr.scouts.ch/ oder https://pfadi.swiss/it/midata/
+* Die Mitte: Wir zur Zeit noch erstellt (Mehrsprachig)
 
 # Processes
 
