@@ -1,3 +1,2 @@
-* [Rollen](Rollen)
-* [Personen filtern](Personen-Filtern)
-* [Zugriffskonzept](Zugriffskonzept)
+* [Webseite](https://www.hitobito.com)
+* [Benutzer Doku](https://hitobito.readthedocs.io/)
