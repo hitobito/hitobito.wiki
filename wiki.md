@@ -1,8 +1,9 @@
+# Wiki Seite von hitobito 人人
 In dieser Wiki Seite werden zusätzliche öffentliche Informationen zu hitobito gepflegt.
 
 Allgemeine Informationen rund um hitobito gibt es auf der Webseite http://hitobito.com/
 
-# Benutzer Dokumentation
+## Benutzer Dokumentation
 
 Eine einfache User Dokumentation ist unter https://hitobito.readthedocs.io beschrieben. Diese ist auch Open Source und kann unter https://github.com/hitobito/user_documentation/ erweitert werden. 
 
@@ -13,7 +14,7 @@ Von einigen Kunden sind weiter kundenspezifische Dokumentation vorhanden.
 * PBS: http://info-de.scouts.ch/ oder http://info-fr.scouts.ch/ oder https://pfadi.swiss/it/midata/
 * Die Mitte: Wir zur Zeit noch erstellt (Mehrsprachig)
 
-# Processes
+## Processes
 
 
 * [Collaborative Development](Collaborative-Development)
@@ -21,16 +22,16 @@ Von einigen Kunden sind weiter kundenspezifische Dokumentation vorhanden.
 * [Wartung](Wartung)
 * [Support](Support)
 
-# Community Meetings
+## Community Meetings
 
 * [Community Meetings](Community-Meetings)
 
-# Communication
+## Communication
 
 * [Konzept](Concept)
 * [Texte und Textbausteine](Texts)
 
-# Checklisten
+## Prozess & Checklisten
 
 * [Definition of Ready](Definition-of-Ready)
 * [Definition of Implemented](Definition-of-Implemented)
