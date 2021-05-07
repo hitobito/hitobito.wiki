@@ -32,7 +32,6 @@ Wir bauen unser Anleitungen und Dokumentation hier auf. Jeder darf gerne beitrag
 # Checklisten
 
 * [Definition of Ready](Definition-of-Ready)
-* [Definition of In Progress](Definition-of-InProgress)
 * [Definition of Implemented](Definition-of-Implemented)
 * [Definition of Done](Definition-of-Done)
 * [Closing Issues](Checklist-for-closing-Issue)
