@@ -14,22 +14,10 @@ Von einigen Kunden sind weiter kundenspezifische Dokumentation vorhanden.
 * PBS: http://info-de.scouts.ch/ oder http://info-fr.scouts.ch/ oder https://pfadi.swiss/it/midata/
 * Die Mitte: Wir zur Zeit noch erstellt (Mehrsprachig)
 
-## Processes
-
-
-* [Collaborative Development](Collaborative-Development)
-* [Neues Paket für Kunde](Kundenpaket)
-* [Wartung](Wartung)
-* [Support](Support)
-
-## Community Meetings
+## Community
 
 * [Community Meetings](Community-Meetings)
 
-## Communication
-
-* [Konzept](Concept)
-* [Texte und Textbausteine](Texts)
 
 ## Prozess & Checklisten
 
@@ -37,3 +25,14 @@ Von einigen Kunden sind weiter kundenspezifische Dokumentation vorhanden.
 * [Definition of Implemented](Definition-of-Implemented)
 * [Definition of Done](Definition-of-Done)
 * [Closing Issues](Checklist-for-closing-Issue)
+
+## Archiv / Deprecated
+* [Collaborative Development](Collaborative-Development)
+* [Neues Paket für Kunde](Kundenpaket)
+* [Wartung](Wartung)
+* [Support](Support)
+
+Communication
+
+* [Konzept](Concept)
+* [Texte und Textbausteine](Texts)
