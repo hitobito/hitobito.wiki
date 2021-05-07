@@ -25,6 +25,7 @@ Von einigen Kunden sind weitere kundenspezifische Dokumentation vorhanden:
 * [Definition of Implemented](Definition-of-Implemented)
 * [Definition of Done](Definition-of-Done)
 * [Closing Issues](Checklist-for-closing-Issue)
+* [Github Labels](Labels)
 
 ## Archiv / Deprecated
 * [Collaborative Development](Collaborative-Development)
