@@ -1,7 +1,7 @@
 # Wiki Seite von hitobito 人人
-In dieser Wiki Seite werden zusätzliche öffentliche Informationen zu hitobito gepflegt. Diese Seite beschreibt die Prozesse, Community und liefert weitere Informationen für die Benutzer. Eine [technisch Dokumentation](https://github.com/hitobito/hitobito/tree/master/doc) ist im Repository vorhanden.
+In dieser Wiki Seite werden zusätzliche, öffentliche Informationen zu hitobito gepflegt. Diese Seite beschreibt die Prozesse, Community und liefert weitere Informationen für die Benutzer und Kunden. Eine [technisch Dokumentation](https://github.com/hitobito/hitobito/tree/master/doc) ist im Repository vorhanden.
 
-Allgemeine Informationen rund um hitobito gibt es auf der [Webseite](http://hitobito.com/)
+Allgemeine Informationen rund um hitobito gibt es auf der [Webseite](http://hitobito.com/).
 
 ## Benutzer Dokumentation
 
