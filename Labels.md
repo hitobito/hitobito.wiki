@@ -1,4 +1,4 @@
-Die Labels werden für hitobito direkt auf [github](https://github.com/hitobito/hitobito/labels) definiert. Die Tickets sind pro Repo definiert. Bei Wagon-Repos müssen die Tickets falls benötigt redundant gepflegt werden.
+Die Labels werden für hitobito direkt auf [github](https://github.com/hitobito/hitobito/labels) definiert. Die Labels sind pro Repo definiert. Bei Wagon-Repos müssen die Tickets, falls benötigt, redundant gepflegt werden.
 
 Allgemeine Labels
 
@@ -26,3 +26,12 @@ Allgemeine Labels
 Durch gewisse Automatisierung werden einige Labels gesetzt. u.a. von Dependa-bot.
 * **dependencies** Pull requests that update a dependency file 
 * **javascript** Pull requests that update Javascript code 
+
+
+## Farbcodes:
+Violette: Kunde, wo wird es umgesetzt
+blau: Epic, Project Management
+gelb: Technologie
+rot: bug
+grün: Community Hilfe / Firste issue
+Schwarz: inaktiv, invalid
