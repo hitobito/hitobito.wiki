@@ -43,23 +43,26 @@ Siehe https://github.com/hitobito/hitobito/wiki/Definition-of-Ready
 Siehe https://github.com/hitobito/hitobito/wiki/Definition-of-Implemented
 
 -> Lead: Dev
+
 -> Outcome: **Pull Requests**
 
 # Review
+Siehe https://github.com/hitobito/hitobito/wiki/Definition-of-Done
 
 -> Lead: Reviewer (4-Augen-Prinzip)
-siehe https://github.com/hitobito/hitobito/wiki/Definition-of-Done
 
 -> Outcome: **Review**
 
 # Closing
 Siehe https://github.com/hitobito/hitobito/wiki/Checklist-for-closing-Issue
 
--> Dev
+-> Lead: Dev
+
 -> Outcome: **Geschlossenes Issues**
 
 # Release
 Der produktive Release erfolgt in Absprache mit dem Kunden. Dies geschieht über den entsprechenden PO
 
--> Lead PO, Umsetzung Wochenverantwortlicher
+-> Lead: PO, Umsetzung Wochenverantwortlicher
+
 -> Outcome: **Produktiver Release**
