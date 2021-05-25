@@ -30,7 +30,10 @@ Beispiel: https://github.com/hitobito/hitobito_die_mitte/issues/8
 
 Dienstag Nachmittag
 
-Development Backlog wird bis Freitag Abend priorisiert und der Refinement-Main zugewiesen.
+Development Backlog wird bis Freitag Abend priorisiert und der Refinemer zugewiesen.
+
+Refiner ist dafür Verantwortlich die Tickets in die Ready-Spalte zu verschieben.
+
 
 Die Epics werden auf umsetzbare Issues heruntergebrochen. Innerhalb des Refinement wird auch die Umsetzung festgehalten.
 
