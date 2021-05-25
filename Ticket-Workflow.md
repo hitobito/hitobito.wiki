@@ -28,6 +28,10 @@ Beispiel: https://github.com/hitobito/hitobito_die_mitte/issues/8
 
 # Refinement
 
+Dienstag Nachmittag
+
+Development Backlog wird bis Freitag Abend priorisiert und der Refinement-Main zugewiesen.
+
 Die Epics werden auf umsetzbare Issues heruntergebrochen. Innerhalb des Refinement wird auch die Umsetzung festgehalten.
 
 Template: https://github.com/hitobito/hitobito/blob/master/.github/ISSUE_TEMPLATE/feature.md
