@@ -26,7 +26,7 @@ Beispiel: https://github.com/hitobito/hitobito_die_mitte/issues/8
 
 -> Outcome: **Epics**
 
-# Refinement
+# Sprint-Refinement
 
 Dienstag Nachmittag
 
