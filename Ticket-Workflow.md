@@ -26,16 +26,10 @@ Beispiel: https://github.com/hitobito/hitobito_die_mitte/issues/8
 
 -> Outcome: **Epics**
 
-# Sprint-Refinement
-
-Dienstag Nachmittag
-
-Development Backlog wird bis Freitag Abend priorisiert und der Refinemer zugewiesen.
-
-Refiner ist dafür Verantwortlich die Tickets in die Ready-Spalte zu verschieben.
-
-
-Die Epics werden auf umsetzbare Issues heruntergebrochen. Innerhalb des Refinement wird auch die Umsetzung festgehalten.
+# Refinement mit Kunde und Dev
+Sobald die Epics definiert sind, wird mit dem Kunden ein Termin vereinbart, in welchem die Epics zusammen mit einem Entwickler besprochen werden.
+Im Nachgang erfahren die Epics vom Entwickler ein erstes Refinement. Dabei erhalten sie detaillierte Tech-Specs und werden in "Mundgerechte" Issues heruntergebrochen.
+Innerhalb des Refinement wird auch die Umsetzung festgehalten.
 
 Template: https://github.com/hitobito/hitobito/blob/master/.github/ISSUE_TEMPLATE/feature.md
 
@@ -44,6 +38,18 @@ Siehe https://github.com/hitobito/hitobito/wiki/Definition-of-Ready
 -> Lead: Dev welcher im Kundenkontakt ist, für Rückfragen: PO
 
 -> Outcome: **Issues**
+
+# Sprint-Refinement
+
+Dienstag Nachmittag
+
+Development Backlog wird bis Freitag Abend priorisiert und der Refinemer zugewiesen.
+
+Die Refined-Tickets werden nochmals auf ihre vollständigkeit überprüft und bei Bedarf werden noch die letzten Details ergänzt und das Issue in die Ready-Spalte gezogen.
+
+Refiner ist dafür Verantwortlich die Tickets in die Ready-Spalte zu verschieben.
+
+-> Outcome: **Issues Ready for Sprint**
 
 # Umsetzung
 
