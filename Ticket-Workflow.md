@@ -35,6 +35,10 @@ Template: https://github.com/hitobito/hitobito/blob/master/.github/ISSUE_TEMPLAT
 
 Siehe https://github.com/hitobito/hitobito/wiki/Definition-of-Ready
 
+## Vorgehen bei Issues mit grossen Diskussionen
+Zuweilen kommt es vor, dass bei einem Issue eine Diskussion entsteht über die beste Umsetzung, Fragen geklärt werden etc. Bei diesen Issues ist es jeweils sehr Aufwändig, die Entscheidungen nachzuvollziehen.
+In solchen Fällen sollen ein "Folge-Issue" erstellt werden, welches die Entscheidungen zusammenfasst und übersichtlich aufbereitet.
+
 -> Lead: Dev welcher im Kundenkontakt ist, für Rückfragen: PO
 
 -> Outcome: **Issues**
@@ -79,3 +83,4 @@ Der produktive Release erfolgt in Absprache mit dem Kunden. Dies geschieht über
 -> Lead: PO, Umsetzung Wochenverantwortlicher
 
 -> Outcome: **Produktiver Release**
+
