@@ -11,10 +11,18 @@ Der Prozess besteht aus folgenden Schritten:
 5. Closing
 6. Release
 
+# Eingang der Anforderung
+* Help-Tickets
+* Github-Issue (Diskussion)
+* Offerte
+* Community-Meetings
+* Bug-Reports
+* Tech/Security-Issues
+
 
 # Konzeption
 
-Aus der Offerte werden entsprechende Epics erstellt. Inhalt kann aus der Offerte übernommen werden. Weiter können Anforderungen von Kunden eine gute Grundlage bieten.
+Aus der Offerte werden vom PO/PL die entsprechenden Epics erstellt. Inhalt kann aus der Offerte übernommen werden. Weiter können Anforderungen von Kunden eine gute Grundlage bieten.
 Falls bereits absehbar können einzelne kleinere Issues erstellt werden.
 Diese Issues werden zum Epic verwiesen.
 
