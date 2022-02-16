@@ -92,5 +92,8 @@ Der produktive Release erfolgt in Absprache mit dem Kunden. Dies geschieht über
 
 -> Outcome: **Produktiver Release**
 
+![image](https://user-images.githubusercontent.com/17568539/154291104-a2cf0e20-ec9c-44df-beeb-d9e34e929bb2.png)
+
+
 Source: Draw.io
 https://app.diagrams.net/#G1dsbLjHx9boi5n0T91s8jVIfUX23UbmAw
