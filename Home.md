@@ -12,7 +12,7 @@ Von einigen Kunden sind weitere kundenspezifische Dokumentation vorhanden:
 * SBV: [Handbuch](https://handbuch-hitobito.readthedocs.io/de/latest/) und [Erklärvideos](https://www.youtube.com/watch?v=-XPwxKcvS4c&list=UUjGtTWlk8_HvhjCo8eVUmvw&index=13)
 * Jubla: http://jubla.ch/datenbank
 * PBS: http://info-de.scouts.ch/ oder http://info-fr.scouts.ch/ oder https://pfadi.swiss/it/midata/
-* Die Mitte: Wir zur Zeit noch erstellt (Mehrsprachig)
+* Die Mitte: Wird zur Zeit noch erstellt (Mehrsprachig)
 
 ## Technische Dokumentation
 Eine [technische Dokumentation](https://github.com/hitobito/hitobito/tree/master/doc) ist im Repository vorhanden.
