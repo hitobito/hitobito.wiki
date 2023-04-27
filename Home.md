@@ -16,30 +16,3 @@ Von einigen Kunden sind weitere kundenspezifische Dokumentation vorhanden:
 
 ## Technische Dokumentation
 Eine [technische Dokumentation](https://github.com/hitobito/hitobito/tree/master/doc) ist im Repository vorhanden.
-
-
-# Archiv / Deprecated
-
-## Community
-
-* [Community Meetings](Community-Meetings)
-
-
-## Prozess & Checklisten
-* [Ticket Workflow](Ticket-Workflow)
-* [Definition of Ready](Definition-of-Ready)
-* [Definition of Implemented](Definition-of-Implemented)
-* [Definition of Done](Definition-of-Done)
-* [Closing Issues](Checklist-for-closing-Issue)
-* [Github Labels](Labels)
-
-
-* [Collaborative Development](Collaborative-Development)
-* [Neues Paket für Kunde](Kundenpaket)
-* [Wartung](Wartung)
-* [Support](Support)
-
-Communication
-
-* [Konzept](Concept)
-* [Texte und Textbausteine](Texts)
