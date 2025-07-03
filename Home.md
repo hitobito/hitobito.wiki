@@ -9,7 +9,7 @@ Für Hitobito gibt es eine generische [Benutzer Dokumentation](https://hitobito.
 
 Von einigen Kunden sind weitere kundenspezifische Dokumentation vorhanden:
 
-* SBV: [Handbuch](https://handbuch-hitobito.readthedocs.io/de/latest/) und [Erklärvideos](https://www.youtube.com/watch?v=-XPwxKcvS4c&list=UUjGtTWlk8_HvhjCo8eVUmvw&index=13)
+* SBV: [Handbuch](https://hitobito-manual-sbv-de.readthedocs.io/de/latest/) und [Erklärvideos](https://www.youtube.com/watch?v=-XPwxKcvS4c&list=UUjGtTWlk8_HvhjCo8eVUmvw&index=13)
 * Jubla: http://jubla.ch/datenbank
 * PBS: http://info-de.scouts.ch/ oder http://info-fr.scouts.ch/ oder https://pfadi.swiss/it/midata/
 * Die Mitte: Wird zur Zeit noch erstellt (Mehrsprachig)
